@@ -15,7 +15,7 @@
     ]
   },
   "research interests":{
-    "summary": "I am interested in efficient Deep learning, particularly making Large Language models and Vision models more efficient through quantization, pruning, and PEFT. I am also interested and have experience in modern Deep Learning paradigms such as Multimodal models, LLMs, and, INRs."
+    "summary": "I am interested in efficient Deep learning, - making Large Language models and Diffusion models efficient through quantization, distillation, and PEFT. I have experience working with Diffusion models, LLMs, and INRs"
   },
   "work": [
     {
@@ -23,11 +23,25 @@
       "url":"https://deepmind.google/",
       "team": "Perception: Humans & Interactions team",
       "position": "Student Researcher",
-      "startDate": "2024-04",
-      "endDate": "2024-10",
+      "location": "Seattle, WA",
+      "startDate": "2025-05",
+      "endDate": "2025-11",
       "highlights": [
-        "Training ultra-low precision Mixture-of-Experts model for approximating general floating point models.",
-        "Designing efficient quantization schemes for multi-modal generative models with theoretical guarantees."
+        "Developed a sparse Mixture-of-Experts (MoE) adaptation of a dense diffusion model, achieving a 50% reduction in FeedForward layer computational overhead.",
+        "Formulated a novel regularization objective to enforce expert orthogonality, effectively minimizing active parameter counts by penalizing inter-expert similarity."
+      ]
+    },
+    {
+      "name": "Google DeepMind",
+      "url":"https://deepmind.google/",
+      "team": "Perception: Humans & Interactions team",
+      "position": "Student Researcher",
+      "location": "Seattle, WA",
+      "startDate": "2024-04",
+      "endDate": "2024-12",
+      "highlights": [
+        "Developed a novel Parameter Efficient Fine-Tuning (PEFT) method for transformer-based models that perform on par or better than LoRA with 10x the lower number of parameters.",
+        "Trained ultra-low precision Mixture-of-Experts models for Vision and Language tasks, achieving as low as 10% the number of active parameters in the Feed-Forward layers."
       ]
     },
     {
@@ -35,6 +49,7 @@
       "url": "https://www.ti.com/about-ti/company/what-we-do.html",
       "team": "High Speed Signal Conditioning team",
       "position": "Systems Engineer",
+      "location": "Bangalore, India",
       "startDate": "2019-03",
       "endDate": "2021-08",
       "highlights": [
@@ -47,6 +62,7 @@
       "url": "https://www.ti.com/about-ti/company/what-we-do.html",
       "team": "Wireless Infrastructure Team",
       "position": "Systems Engineer",
+      "location": "Bangalore, India",
       "startDate": "2018-07",
       "endDate": "2019-02",
       "highlights": [
@@ -63,7 +79,7 @@
       "url": "https://www.wisc.edu/",
       "studyType": "PhD",
       "startDate": "2024-01-01",
-      "endDate": "2026-05-01"
+      "endDate": "2027-12-15"
     },
     {
       "institution": "University of Wisconsin-Madison",
@@ -72,7 +88,7 @@
       "url": "https://www.wisc.edu/",
       "studyType": "MS",
       "startDate": "2021-09-01",
-      "endDate": "2026-05-01"
+      "endDate": "2026-10-01"
     },
     {
       "institution": "Indian Institute of Technology, Madras",
@@ -85,6 +101,13 @@
     }
   ],
   "publications": [
+    {
+      "name": "FrameFT: Fine-Tuning of Transformer models with Frames",
+      "publisher": "Forty-third International Conference on Machine Learning (ICML)",
+      "releaseDate": "2026",
+      "url": "https://openreview.net/pdf?id=KCfbSVIheg",
+      "summary": "A PEFT method that updates sparse coefficients in a Fusion Frame basis, enabling low storage, high inference throughput and ultra-low-latency <em>hot-swapping</em> of adapters."
+    },
     {
       "name": "FrameQuant: Flexible Low-Bit Quantization for Transformers",
       "publisher": "Proceedings of International Conference on Machine Learning (ICML)",
@@ -103,19 +126,19 @@
       "name": "Offset Correction in High-Speed Serial Link Receivers",
       "publisher": "US Patent",
       "releaseDate": "2022",
-      "url": "https://patentcenter.uspto.gov/applications/17363855"
+      "url": "https://patents.google.com/patent/US20220182266A1/en"
     },
     {
       "name": "Lane Adaptation in High-Speed Serial Links",
       "publisher": "US Patent",
       "releaseDate": "2021",
-      "url": "https://patentcenter.uspto.gov/applications/17205456"
+      "url": "https://patents.google.com/patent/US11177986B1/en"
     },
     {
       "name": "Digital Upconverter for Radio Frequency Sampling Transmitter",
       "publisher": "US Patent",
       "releaseDate": "2021",
-      "url": "https://patentcenter.uspto.gov/applications/17493943"
+      "url": "https://patents.google.com/patent/US11171681B2/en"
     }
   ],
   "research projects": [
@@ -180,6 +203,7 @@
         "Computer Vision",
         "Quantization",
         "PEFT",
+        "MoE",
         "INR"
       ]
     },
@@ -191,6 +215,7 @@
         "Python",
         "Pytorch",
         "Jax",
+        "CUDA",
         "Assembly",
         "C",
         "C++"
